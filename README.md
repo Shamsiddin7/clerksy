@@ -2,7 +2,7 @@
 
 A responsive, accessible, and interactive landing page for **Clerksy**, a people-first HR partner helping growing companies build inclusive and compliant workplaces.
 
-**Live Demo:** [shamsiddin7.github.io/claresky](https://shamsiddin7.github.io/claresky/)
+**Live Demo:** [shamsiddin7.github.io/clerksy](https://shamsiddin7.github.io/clerksy/)
 
 ## Highlights
 
